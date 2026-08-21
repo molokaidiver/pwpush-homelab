@@ -1,0 +1,83 @@
+/* LiveU brand accent theme for Password Pusher
+   Colors sourced from liveu.tv production CSS + logo assets:
+   #FF4300 primary orange | #0061C6 secondary blue | #111833 navy */
+
+:root {
+  --bs-primary: #FF4300;
+  --bs-primary-rgb: 255, 67, 0;
+  --bs-link-color: #FF4300;
+  --bs-link-color-rgb: 255, 67, 0;
+  --bs-link-hover-color: #DE3A00;
+  --bs-link-hover-color-rgb: 222, 58, 0;
+  --bs-focus-ring-color: rgba(255, 67, 0, 0.25);
+  --liveu-orange: #FF4300;
+  --liveu-orange-dark: #DE3A00;
+  --liveu-blue: #0061C6;
+  --liveu-blue-dark: #0055AD;
+  --liveu-navy: #111833;
+}
+
+/* Primary buttons */
+.btn-primary {
+  --bs-btn-bg: var(--liveu-orange);
+  --bs-btn-border-color: var(--liveu-orange);
+  --bs-btn-hover-bg: var(--liveu-orange-dark);
+  --bs-btn-hover-border-color: var(--liveu-orange-dark);
+  --bs-btn-active-bg: var(--liveu-orange-dark);
+  --bs-btn-active-border-color: var(--liveu-orange-dark);
+  --bs-btn-focus-shadow-rgb: 255, 67, 0;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--liveu-orange);
+  --bs-btn-border-color: var(--liveu-orange);
+  --bs-btn-hover-bg: var(--liveu-orange);
+  --bs-btn-hover-border-color: var(--liveu-orange);
+  --bs-btn-active-bg: var(--liveu-orange);
+  --bs-btn-active-border-color: var(--liveu-orange);
+}
+
+/* Secondary accent (blue) for elements using bs-secondary as a highlight */
+.btn-secondary {
+  --bs-btn-bg: var(--liveu-blue);
+  --bs-btn-border-color: var(--liveu-blue);
+  --bs-btn-hover-bg: var(--liveu-blue-dark);
+  --bs-btn-hover-border-color: var(--liveu-blue-dark);
+  --bs-btn-active-bg: var(--liveu-blue-dark);
+  --bs-btn-active-border-color: var(--liveu-blue-dark);
+}
+
+/* Utility classes */
+.text-primary { color: var(--liveu-orange) !important; }
+.bg-primary { background-color: var(--liveu-orange) !important; }
+.border-primary { border-color: var(--liveu-orange) !important; }
+.badge.bg-primary { background-color: var(--liveu-orange) !important; }
+
+/* Navbar accent */
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: var(--liveu-orange) !important;
+}
+
+/* Form focus state */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--liveu-orange);
+  box-shadow: 0 0 0 0.25rem rgba(255, 67, 0, 0.25);
+}
+
+/* Links */
+a { color: var(--liveu-orange); }
+a:hover { color: var(--liveu-orange-dark); }
+
+/* Pagination active state */
+.pagination .page-item.active .page-link {
+  background-color: var(--liveu-orange);
+  border-color: var(--liveu-orange);
+}
+
+/* Spinners / progress bars */
+.progress-bar,
+.spinner-border.text-primary {
+  background-color: var(--liveu-orange) !important;
+}

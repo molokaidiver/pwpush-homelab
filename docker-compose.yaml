@@ -1,0 +1,26 @@
+services:
+  pwpush:
+    image: pglombardo/pwpush:latest
+    container_name: pwpush
+    restart: unless-stopped
+    ports:
+      - "8092:5100"
+    volumes:
+      - ./data:/opt/PasswordPusher/storage
+    environment:
+      - TZ=Pacific/Honolulu
+      - SECRET_KEY_BASE=${SECRET_KEY_BASE}
+      - PWPUSH_MASTER_KEY=${PWPUSH_MASTER_KEY}
+      - PWP__HOST_DOMAIN=pwp.mkkhub.net
+      - PWP__HOST_PROTOCOL=https
+      - "PWP__ALLOWED_HOSTS=pwp.mkkhub.net pwp.local 192.168.1.50:8092 localhost:8092"
+      - PWP__MAIL__SMTP_ADDRESS=smtp.gmail.com
+      - PWP__MAIL__SMTP_PORT=587
+      - PWP__MAIL__SMTP_DOMAIN=gmail.com
+      - PWP__MAIL__SMTP_AUTHENTICATION=plain
+      - PWP__MAIL__SMTP_ENABLE_STARTTLS_AUTO=true
+      - PWP__MAIL__SMTP_USER_NAME=${SMTP_USER_NAME}
+      - PWP__MAIL__SMTP_PASSWORD=${SMTP_PASSWORD}
+      - PWP__MAIL__MAILER_SENDER=${MAILER_SENDER}
+      - PWP__ENABLE_USER_ACCOUNT_EMAILS=true
+      - PWP__DISABLE_SIGNUPS=true
